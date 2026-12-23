@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #1c1c1c;
+            color: white;
+        }
+        header {
+            background-color: #b81c1c;
+            text-align: center;
+            padding: 30px;
+        }
+        h1 {
+            font-size: 34px;
+        }
+        .funcionamento {
+            text-align:center;
+            background:#2b2b2b;
+            padding:15px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        h2 {
+            color: #ff6b6b;
+            margin: 30px 0 15px;
+        }
+        .produto {
+            background-color: #2b2b2b;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 18px;
+            display: flex;
+            gap:15px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .produto img {
+            width: 140px;
+            height: 140px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .info {
+            flex: 1;
+        }
+        .info h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+        .preco {
+            color: #ffcc00;
+            font-weight: bold;
+            font-size: 19px;
+        }
+        .pedido-area {
+            background-color: #2b2b2b;
+            border-radius:12px;
+            padding:22px;
+            margin-top:40px;
+        }
+        input, select, textarea {
+            width:100%;
+            padding:12px;
+            margin:10px 0 20px;
+            border-radius:8px;
+            border:none;
+            font-size:16px;
+        }
+        button {
+            background-color:#b81c1c;
+            color:white;
+            width:100%;
+            padding:15px;
+            border:none;
+            border-radius:8px;
+            font-size:20px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍕 PIZZARIA</h1>
+        <p>Faça já o seu pedido!</p>
+    </header>
+
+    <div class="funcionamento">
+        <h3>🕒 FUNCIONAMOS: SÁBADO E DOMINGO!</h3>
+    </div>
+
+    <div class="container">
+        <h2>🍕 PIZZAS</h2>
+
+        <div class="produto">
+            <img src="pizza-calabresa.jpg" alt="Pizza Calabresa">
+            <div class="info">
+                <h3>Pizza de Calabresa</h3>
+                <p>M: R$ 38,00 | G: R$ 45,00 | GG: R$ 60,00</p>
+            </div>
+        </div>
+
+        <div class="produto">
+            <img src="pizza-frango.jpg" alt="Pizza de Frango">
+            <div class="info">
+                <h3>Pizza de Frango</h3>
+                <p>M: R$ 38,00 | G: R$ 45,00 | GG: R$ 60,00</p>
+            </div>
+        </div>
+
+        <div class="produto">
+            <img src="pizza-portuguesa.jpg" alt="Pizza Portuguesa">
+            <div class="info">
+                <h3>Pizza Portuguesa</h3>
+                <p>M: R$ 38,00 | G: R$ 45,00 | GG: R$ 60,00</p>
+            </div>
+        </div>
+
+        <h2>🥐 SALGADOS</h2>
+
+        <div class="produto">
+            <img src="coxinha.jpg" alt="Coxinha">
+            <div class="info">
+                <h3>Coxinha</h3>
+                <p class="preco">R$ 4,00</p>
+            </div>
+        </div>
+
+        <div class="produto">
+            <img src="enroladinho.jpg" alt="Enroladinho">
+            <div class="info">
+                <h3>Enroladinho</h3>
+                <p class="preco">R$ 4,00</p>
+            </div>
+        </div>
+
+        <div class="produto">
+            <img src="pastel.jpg" alt="Pastel">
+            <div class="info">
+                <h3>Pastel</h3>
+                <p class="preco">R$ 7,00 — Sabores: Carne, Frango, Frango com Catupiry</p>
+            </div>
+        </div>
+
+        <div class="pedido-area">
+            <h2>📝 FAÇA SEU PEDIDO AQUI!</h2>
+
+            <input type="text" id="nome" placeholder="Digite o seu nome" required>
+            <textarea id="endereco" placeholder="Digite o seu endereço para entrega"></textarea>
+
+            <select id="tipoPedido">
+                <option value="">Escolha o tipo de pedido</option>
+                <option value="pizzaNormal">Pizza de um sabor só</option>
+                <option value="metade">Pizza Metade / Metade</option>
+                <option value="salgado">Salgado</option>
+            </select>
+
+            <select id="sabor1">
+                <option value="">Escolha o primeiro sabor da pizza</option>
+                <option value="Calabresa">Calabresa</option>
+                <option value="Frango">Frango</option>
+                <option value="Portuguesa">Portuguesa</option>
+            </select>
+
+            <select id="sabor2">
+                <option value="">Escolha o segundo sabor (se for metade)</option>
+                <option value="Calabresa">Calabresa</option>
+                <option value="Frango">Frango</option>
+                <option value="Portuguesa">Portuguesa</option>
+            </select>
+
+            <select id="tamanho">
+                <option value="">Escolha o tamanho da pizza</option>
+                <option value="M">M — R$38</option>
+                <option value="G">G — R$45</option>
+                <option value="GG">GG — R$60</option>
+            </select>
+
+            <select id="salgado">
+                <option value="">Escolha o salgado</option>
+                <option value="Coxinha">Coxinha — R$4</option>
+                <option value="Enroladinho">Enroladinho — R$4</option>
+                <option value="Pastel de Carne">Pastel de Carne — R$7</option>
+                <option value="Pastel de Frango">Pastel de Frango — R$7</option>
+                <option value="Pastel de Frango com Catupiry">Pastel de Frango com Catupiry — R$7</option>
+            </select>
+
+            <button onclick="enviarPedido()">ENVIAR PEDIDO NO WHATSAPP</button>
+        </div>
+    </div>
+
+    <script>
+        function enviarPedido(){
+            let nome = document.getElementById('nome').value;
+            let endereco = document.getElementById('endereco').value;
+            let tipoPedido = document.getElementById('tipoPedido').value;
+            let sabor1 = document.getElementById('sabor1').value;
+            let sabor2 = document.getElementById('sabor2').value;
+            let tamanho = document.getElementById('tamanho').value;
+            let salgado = document.getElementById('salgado').value;
+
+            if(nome == ""){
+                alert("Preencha o seu nome!");
+                return;
+            }
+
+            let mensagem = `Olá! Meu nome é ${nome}.\nEndereço para entrega: ${endereco}\n`;
+
+            if(tipoPedido == "pizzaNormal"){
+                mensagem += `Eu quero uma pizza ${sabor1} tamanho ${tamanho}`;
+            }
+            else if(tipoPedido == "metade"){
+                mensagem += `Eu quero uma pizza METADE ${sabor1} e METADE ${sabor2} tamanho ${tamanho}`;
+            }
+            else if(tipoPedido == "salgado"){
+                mensagem += `Eu quero ${salgado}`;
+            }
+
+            let numero = "558191522907";
+            window.open(`https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`);
+        }
+    </script>
+</body>
+</html>
